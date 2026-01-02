@@ -1,0 +1,41 @@
+/* 1. Importamos la fuente diabólica directamente aquí para tener el HTML limpio */
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Nosifer&display=swap');
+
+body {
+  margin: 0;
+  background-color: #fff7d5; /* Color "lindo" inicial */
+  
+  /* Centrado del Canvas */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  /* 🔥 DARK UX: TRUCOS PSICOLÓGICOS 🔥 */
+  
+  /* 1. Quitar las barras de scroll para que se sientan atrapados */
+  overflow: hidden; 
+
+  /* 2. Prohibido seleccionar nada. Si intentan arrastrar o sombrear, no funciona */
+  user-select: none;
+  -webkit-user-select: none; /* Para Safari/Chrome */
+  -moz-user-select: none;    /* Para Firefox */
+
+  /* 3. EL CURSOR MENTIROSO: 
+     Ponemos el cursor de "cargando" (el relojito o rueda azul).
+     Esto genera ansiedad porque piensan que la página está lenta o trabada. */
+  cursor: wait; 
+  /* Opcional: Si quieres que el mouse desaparezca por completo usa: cursor: none; */
+}
+
+/* Estilo para el lienzo de p5.js */
+canvas {
+  /* Una sombra fuerte para que parezca que flota ominosamente */
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+  
+  /* Un borde negro grueso para que parezca una esquela funeraria */
+  border: 4px solid black;
+  
+  /* Bordes apenas redondeados */
+  border-radius: 4px;
+}
